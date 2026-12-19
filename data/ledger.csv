@@ -1,0 +1,169 @@
+date,item,qty_sold
+2026-12-01,Beras 5kg,2
+2026-12-01,Minyak Goreng 1L,9
+2026-12-01,Gula Pasir 1kg,4
+2026-12-01,Telur Ayam 1kg,5
+2026-12-01,Kopi Sachet,8
+2026-12-01,Mie Instan,24
+2026-12-01,Sabun Mandi,3
+2026-12-01,Deterjen Sachet,8
+2026-12-01,Teh Celup,2
+2026-12-01,Susu Kental Manis,4
+2026-12-01,Tepung Terigu 1kg,6
+2026-12-01,Gas LPG 3kg,2
+2026-12-02,Beras 5kg,3
+2026-12-02,Minyak Goreng 1L,4
+2026-12-02,Gula Pasir 1kg,4
+2026-12-02,Telur Ayam 1kg,2
+2026-12-02,Kopi Sachet,24
+2026-12-02,Mie Instan,22
+2026-12-02,Sabun Mandi,3
+2026-12-02,Deterjen Sachet,10
+2026-12-02,Teh Celup,2
+2026-12-02,Susu Kental Manis,1
+2026-12-02,Tepung Terigu 1kg,1
+2026-12-02,Gas LPG 3kg,2
+2026-12-03,Beras 5kg,2
+2026-12-03,Minyak Goreng 1L,5
+2026-12-03,Gula Pasir 1kg,2
+2026-12-03,Telur Ayam 1kg,4
+2026-12-03,Kopi Sachet,17
+2026-12-03,Mie Instan,31
+2026-12-03,Sabun Mandi,4
+2026-12-03,Deterjen Sachet,12
+2026-12-03,Teh Celup,2
+2026-12-03,Susu Kental Manis,3
+2026-12-03,Tepung Terigu 1kg,5
+2026-12-03,Gas LPG 3kg,3
+2026-12-04,Beras 5kg,3
+2026-12-04,Minyak Goreng 1L,2
+2026-12-04,Gula Pasir 1kg,7
+2026-12-04,Telur Ayam 1kg,10
+2026-12-04,Kopi Sachet,14
+2026-12-04,Mie Instan,22
+2026-12-04,Sabun Mandi,3
+2026-12-04,Deterjen Sachet,10
+2026-12-04,Teh Celup,3
+2026-12-04,Susu Kental Manis,1
+2026-12-04,Tepung Terigu 1kg,4
+2026-12-04,Gas LPG 3kg,1
+2026-12-05,Beras 5kg,2
+2026-12-05,Minyak Goreng 1L,6
+2026-12-05,Gula Pasir 1kg,4
+2026-12-05,Telur Ayam 1kg,5
+2026-12-05,Kopi Sachet,25
+2026-12-05,Mie Instan,26
+2026-12-05,Sabun Mandi,2
+2026-12-05,Deterjen Sachet,17
+2026-12-05,Teh Celup,2
+2026-12-05,Susu Kental Manis,4
+2026-12-05,Tepung Terigu 1kg,3
+2026-12-05,Gas LPG 3kg,2
+2026-12-06,Beras 5kg,5
+2026-12-06,Minyak Goreng 1L,5
+2026-12-06,Gula Pasir 1kg,4
+2026-12-06,Telur Ayam 1kg,3
+2026-12-06,Kopi Sachet,28
+2026-12-06,Mie Instan,25
+2026-12-06,Sabun Mandi,3
+2026-12-06,Deterjen Sachet,6
+2026-12-06,Teh Celup,2
+2026-12-06,Susu Kental Manis,7
+2026-12-06,Tepung Terigu 1kg,2
+2026-12-06,Gas LPG 3kg,3
+2026-12-07,Beras 5kg,4
+2026-12-07,Minyak Goreng 1L,4
+2026-12-07,Gula Pasir 1kg,6
+2026-12-07,Telur Ayam 1kg,7
+2026-12-07,Kopi Sachet,30
+2026-12-07,Mie Instan,19
+2026-12-07,Sabun Mandi,3
+2026-12-07,Deterjen Sachet,8
+2026-12-07,Teh Celup,3
+2026-12-07,Susu Kental Manis,5
+2026-12-07,Tepung Terigu 1kg,5
+2026-12-07,Gas LPG 3kg,3
+2026-12-08,Beras 5kg,3
+2026-12-08,Minyak Goreng 1L,8
+2026-12-08,Gula Pasir 1kg,4
+2026-12-08,Telur Ayam 1kg,8
+2026-12-08,Kopi Sachet,15
+2026-12-08,Mie Instan,17
+2026-12-08,Sabun Mandi,2
+2026-12-08,Deterjen Sachet,9
+2026-12-08,Teh Celup,1
+2026-12-08,Susu Kental Manis,2
+2026-12-08,Tepung Terigu 1kg,3
+2026-12-08,Gas LPG 3kg,2
+2026-12-09,Beras 5kg,4
+2026-12-09,Minyak Goreng 1L,4
+2026-12-09,Gula Pasir 1kg,5
+2026-12-09,Telur Ayam 1kg,7
+2026-12-09,Kopi Sachet,37
+2026-12-09,Mie Instan,29
+2026-12-09,Sabun Mandi,3
+2026-12-09,Deterjen Sachet,14
+2026-12-09,Teh Celup,1
+2026-12-09,Susu Kental Manis,5
+2026-12-09,Tepung Terigu 1kg,0
+2026-12-09,Gas LPG 3kg,1
+2026-12-10,Beras 5kg,1
+2026-12-10,Minyak Goreng 1L,7
+2026-12-10,Gula Pasir 1kg,3
+2026-12-10,Telur Ayam 1kg,5
+2026-12-10,Kopi Sachet,19
+2026-12-10,Mie Instan,18
+2026-12-10,Sabun Mandi,3
+2026-12-10,Deterjen Sachet,11
+2026-12-10,Teh Celup,1
+2026-12-10,Susu Kental Manis,4
+2026-12-10,Tepung Terigu 1kg,3
+2026-12-10,Gas LPG 3kg,2
+2026-12-11,Beras 5kg,3
+2026-12-11,Minyak Goreng 1L,6
+2026-12-11,Gula Pasir 1kg,0
+2026-12-11,Telur Ayam 1kg,4
+2026-12-11,Kopi Sachet,19
+2026-12-11,Mie Instan,18
+2026-12-11,Sabun Mandi,2
+2026-12-11,Deterjen Sachet,7
+2026-12-11,Teh Celup,2
+2026-12-11,Susu Kental Manis,2
+2026-12-11,Tepung Terigu 1kg,2
+2026-12-11,Gas LPG 3kg,2
+2026-12-12,Beras 5kg,4
+2026-12-12,Minyak Goreng 1L,8
+2026-12-12,Gula Pasir 1kg,4
+2026-12-12,Telur Ayam 1kg,8
+2026-12-12,Kopi Sachet,23
+2026-12-12,Mie Instan,20
+2026-12-12,Sabun Mandi,2
+2026-12-12,Deterjen Sachet,5
+2026-12-12,Teh Celup,0
+2026-12-12,Susu Kental Manis,3
+2026-12-12,Tepung Terigu 1kg,4
+2026-12-12,Gas LPG 3kg,2
+2026-12-13,Beras 5kg,4
+2026-12-13,Minyak Goreng 1L,9
+2026-12-13,Gula Pasir 1kg,3
+2026-12-13,Telur Ayam 1kg,2
+2026-12-13,Kopi Sachet,18
+2026-12-13,Mie Instan,22
+2026-12-13,Sabun Mandi,4
+2026-12-13,Deterjen Sachet,10
+2026-12-13,Teh Celup,2
+2026-12-13,Susu Kental Manis,4
+2026-12-13,Tepung Terigu 1kg,4
+2026-12-13,Gas LPG 3kg,4
+2026-12-14,Beras 5kg,2
+2026-12-14,Minyak Goreng 1L,7
+2026-12-14,Gula Pasir 1kg,3
+2026-12-14,Telur Ayam 1kg,1
+2026-12-14,Kopi Sachet,21
+2026-12-14,Mie Instan,6
+2026-12-14,Sabun Mandi,1
+2026-12-14,Deterjen Sachet,17
+2026-12-14,Teh Celup,3
+2026-12-14,Susu Kental Manis,3
+2026-12-14,Tepung Terigu 1kg,3
+2026-12-14,Gas LPG 3kg,2
